@@ -14,10 +14,12 @@ Following Azure Resources You need to created this demo from your side.
 
 ****Azure Sql Serverless Database**
 
+****Azure Data Factory**
+
 
 ![image](https://user-images.githubusercontent.com/64379307/171499515-fe33b230-7f28-4ed1-8a04-26c60f9be850.png)
 
 
-****Azure Data Factory**
+In ADF, you can parameterized your Linked Services, Pipeline, Dataset, Data flow so you can make it more dynamic and reusable. One Linked service/Pipeline/Dataset/Dataflow can work for anothere purpose for diffrent business outcomes or data.
 
 
