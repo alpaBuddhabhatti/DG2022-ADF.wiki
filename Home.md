@@ -14,6 +14,10 @@ Following Azure Resources You need to created this demo from your side.
 
 ****Azure Sql Serverless Database**
 
+
+![image](https://user-images.githubusercontent.com/64379307/171499515-fe33b230-7f28-4ed1-8a04-26c60f9be850.png)
+
+
 ****Azure Data Factory**
 
 
